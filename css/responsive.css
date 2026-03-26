@@ -1,0 +1,109 @@
+@media (max-width: 800px) {
+    body {
+        background: url(../images/bg-mobile.svg) center center no-repeat;
+        background-size: cover;
+        display: flex;
+        flex-direction: column;
+        margin-top: 5rem;
+        height: 100vh;
+        max-width: 100vw;
+    }
+
+    /* <--- HEADER ---> */
+
+    .header img {
+        width: 25rem;
+    }
+
+    /* <--- MAIN ---> */
+
+    .main {
+        width: 100%;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
+
+    .main .informations p {
+        margin: 2rem 5rem 5rem;
+    }
+
+    .main .informations span {
+        font-size: 1.8rem;
+        padding: 2rem 12rem;
+        border-radius: 5rem;
+    }
+
+    .main .illustration img {
+        max-width: 60rem;
+        margin: 5rem 10rem;
+        justify-self: center;
+    }
+
+    .footer .social {
+        padding: 0;
+        display: flex;
+        width: 100%;
+        justify-content: center;
+        padding-bottom: 5rem;
+    }
+}
+
+ /* <---------- 500px ----------> */
+
+@media (max-width: 500px) {
+
+    body {
+        margin: 0;
+    }
+
+    /* <--- HEADER ---> */
+
+    .header img {
+        padding: 0 0 0 4rem ;
+        margin: 0;
+        justify-self: flex-start;
+        width: 18rem;
+    }
+    
+    /* <--- MAIN ---> */
+
+    .main {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .main .illustration img {
+        margin: 0;
+        padding: 0 5rem;
+        width: 100%;
+    }
+    .main .informations {
+        margin: 0 15rem;
+    }
+
+
+    .main .informations h1 {
+        margin: 3rem;
+        font-size: 3rem;
+    }
+
+    /* <--- FOOTER ---> */
+
+    .footer {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .footer .social {
+        display: flex;
+        min-width: 100%;
+        align-items: center;
+        justify-content: center;
+        padding-bottom: 5rem;
+    }
+
+}

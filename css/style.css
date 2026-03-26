@@ -1,0 +1,111 @@
+html {
+    font-size: 62.5%;
+    color: var(--white);
+    background-color: var(--purple-700);
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    min-width: 100%;
+    background: url('../images/bg-desktop.svg') center center no-repeat;
+    background-size: cover;
+    min-height: 100vh;
+}
+
+/* <--- HEADER ---> */
+
+.header {
+    min-width: 100%;
+    min-height: 15rem;
+    display: flex;
+}
+
+.header img {
+    width: 21.6rem;
+    margin-left: 10rem;
+}
+
+/* <--- MAIN ---> */
+
+.main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.main .illustration img {
+    width: 70rem;
+    margin: 5rem 0 5rem 10rem;
+}
+
+.main .informations {
+    max-width: 67rem;
+    padding: 10rem 5rem;
+}
+
+.main .informations h1 {
+    font-size: 4.4rem;
+    font-weight: 600;
+    margin-bottom: 2.5rem;
+}
+
+.main .informations p {
+    font-size: 2rem;
+    font-family: 'Open Sans', sans-serif;
+    margin-bottom: 4rem;
+    line-height: 3rem;
+}
+
+.main .informations span {
+    font-size: 2rem;
+    padding: 1.7rem 7rem;
+    font-family: 'Poppins', sans-serif;
+    color: var(--purple-700);
+    background-color: var(--white);
+    border-radius: 3rem;
+    box-shadow: .5rem .5rem 1.5rem var(--shadow);
+    transition: 0.2s;
+}
+
+.main .informations a:hover span {
+    color: var(--white);
+    background-color: var(--magenta-400);
+}
+
+/* <--- FOOTER ---> */
+
+.footer {
+    min-width: 100%;
+    min-height: 10rem;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.footer .social {
+    width: 100%;
+    padding-right: 15rem;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.footer .social a {
+    padding: 1rem;
+}
+
+.footer .social a i {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 4rem;
+    height: 4rem;
+    font-size: 2rem;
+    color: var(--white);
+    border: 1px solid;
+    border-radius: 50%;
+    transition: 0.2s;
+}
+
+.footer .social a:hover i {
+    color: var(--magenta-400);
+}
